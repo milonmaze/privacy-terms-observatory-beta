@@ -1,6 +1,6 @@
 Help Center
 Join Netflix
-Sign In
+Sign in
 Back to Help Home
 Print
 Privacy Statement
