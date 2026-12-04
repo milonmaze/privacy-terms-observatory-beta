@@ -23,7 +23,7 @@ People can choose to go back in time and remember places they go with their sign
 
 To help people find things faster and get more helpful results
 
-Search Services History, for example, is a Google account setting that lets signed-in users save activity and associated information like location from services like Search, Maps, and Shopping. When your Personalized Recommendations in Search services setting is on, these services may provide results, curated feeds, and AI responses that are relevant to a general area you’ve searched from in the past.
+Search Services History, for example, is a Google Account setting that lets signed-in users save activity and associated info like location from services like Search, Maps, and Shopping. When your Search Services Personalization setting is on, these services may provide personalized experiences—like recommendations, results, curated feeds, and AI responses—that are relevant to a general area you’ve searched from in the past.
 
 To show more relevant ads
 
@@ -73,11 +73,11 @@ Keep in mind: Devices need an IP address in order to send and receive internet t
 
 From your saved activity
 
-If you’re signed in to your Google Account and have certain history controls turned on, such as Search Services History and Web & App Activity, your activity data on Google sites, apps, and services may be saved as history in your Google Account. Some activity may include information about the general area you were in when using the Google service. When you search for something using a general area, your search will use an area of at least 3 sq km, or expand until the area represents the locations of at least 1,000 people. This helps protect your privacy.
+If you’re signed in to your Google Account and have certain history controls turned on, such as Search Services History and Web & App Activity, your activity data on Google sites, apps, and services may be saved as history in your Google Account. Some activity may include information about the general area you were in when using the Google service. Location data saved in your history will be an area of at least 3 sq km, or expand until the area represents the locations of at least 1,000 people. This helps protect your privacy.
 
 In some cases, areas that you have searched from in the past may be used to estimate a relevant location for your search. For example, if you search for coffee shops while in Chelsea, Google might show results for Chelsea in future searches.
 
-You can view and control how activity data is saved in your Google Account at My Activity.
+You can view and control how activity data is saved as history in your Google Account at My Activity.
 
 If you’re not signed in to your Google Account, Google may store some location information for previous searches from the device you’re using to help provide more relevant results and recommendations. If you turn off Search customization, Google won’t use previous search activity to estimate your location. Learn more about how to search and browse privately.
 
@@ -99,9 +99,8 @@ Some apps need access to your device location in the background, such as Find My
 For more information on how location works on your Android device, see here.
 
 How are Timeline, Search Services History, and Web & App Activity saved in my Google Account?
-Timeline and Web & App Activity
 
-Timeline, Web & App Activity, and Search Services History are Google Account settings that allow users to save activity and associated information like location. Here’s an overview of each. Keep in mind, other features or products may also collect or store location information.
+Timeline, Search Services History, and Web & App Activity are Google Account settings that allow users to save activity and associated information like location. Here’s an overview of each. Keep in mind, other features or products may also collect or store location information.
 
 Timeline
 
@@ -136,11 +135,11 @@ To see if you’ve turned on Timeline, visit your My Activity. Learn more.
 
 Search Services History
 
-Search Services History saves activity on services like Search, Maps, Shopping, Hotels, Flights, Translate, and News to your Google Account when you’re signed-in. History includes things like your searches, places you view in Google Maps, travel you book with Flights and Hotels, things or products you search for, ads you click on, and information from websites you visit with Search services. It also includes related media (like images, files, and audio) from your interactions.
+Search Services History saves activity on services like Search, Maps, Shopping, Hotels, Flights, Translate, and News as history in your Google Account when you’re signed-in. History includes things like your searches, places you view in Google Maps, travel you book with Flights and Hotels, things or products you search for, ads you click on, and info from websites you visit with Search services. It also includes related media (like images, files, and audio) from your interactions.
 
 Your history can also include information about your location from your device’s general area and IP address. For example, if you search for weather information and get results for a location sent from your device, this activity, including the general area your device was in when you searched, is saved to your Search Services History. The precise location that your device sent is not stored, only the location’s general area is stored. The saved location, which can be used to help Google determine a more relevant location in a future search, can come from the IP address or your device. This saved location metadata is automatically deleted from your Search Services History after 30 days.
 
-Search Services History is used to tailor your experiences on Google services. For example, saving your history helps you revisit previous searches, resume a prior conversation with AI Mode or Ask Maps, or get Autocomplete suggestions based on past searches. Depending on your personalization settings, Search Services History data may be used to provide you with personalized recommendations and experiences in Search services or across other Google services. For example, if your Personalized Recommendations setting is on, Search services can provide results, curated feeds, and AI responses that are personalized to you based on information in your Google Account, including your Search Services History and associated information like location. This means you may see results that are relevant to a general location you’ve searched from in the past. Search Services History can also be used to show you more relevant ads, depending on your ads settings. Search Services History will work across your devices wherever you are signed into your account.
+Search Services History is used to tailor your experiences on Google services. For example, saving your history helps you revisit previous searches, resume a prior conversation with AI Mode or Ask Maps, or get Autocomplete suggestions based on past searches. Depending on your personalization settings, Search Services History data may be used to provide you with personalized experiences in Search services or across other Google services. For example, if your Search Services Personalization setting is on, Search services can personalize your experience based on info and insights in your Google Account, including your Search Services History and associated info like location. This means you may see recommendations and results that are relevant to a general location you’ve searched from in the past. Search Services History can also be used to show you more relevant ads, depending on your ads settings. Search Services History will work across your devices wherever you are signed into your account.
 
 You can review and delete location and other information saved with your Search Services History, or turn it off, by visiting My Activity. When this setting is off, new activity from Search services will not be saved to your Search Services History in your Google Account.
 
@@ -155,7 +154,7 @@ To see if your Search Services History is turned on, visit My Activity.
 
 Web & App Activity
 
-Web & App Activity data is used to make your experience more personalized in some Google services, such as Google Assistant, Google Store, and Google TV. It can also be used to show you more relevant ads, depending on your ads settings. Web & App Activity will work across your devices wherever you are signed into your account.
+Web & App Activity data is used to make your experience more personalized in Web & App Activity services, such as Google Assistant, Google Store and Google TV. It can also be used to show you more relevant ads, depending on your ads settings. Web & App Activity will work across your devices wherever you are signed into your account.
 
 When Web & App Activity is on, Google will save data about the things you do across Google services in your account’s Web & App Activity. This includes associated information, like the general area where you used a Google service.
 
@@ -172,7 +171,7 @@ When you turn off Web & App Activity
 You may still have saved activity, which may be used until you delete it. You can delete this anytime. Your saved location information is still automatically deleted after 30 days.
 Turning off Web & App Activity doesn’t impact how location information is saved or used by other settings, such as Timeline. You may still have other types of location information saved as part of other settings, including IP address.
 
-To see if your Web & App Activity is turned on, visit My Activity.
+To see if your Web & App Activity setting is turned on, visit My Activity.
 
 How does Google use location information that is pseudonymous or anonymous?
 
