@@ -8,7 +8,7 @@ Docs
 Chrome Extensions
 Chrome Web Store - Program Policies
 Was this helpful?
-Google Chrome Web Store Developer Agreement
+Google Chrome Web Store Developer Agreement 
 On this page
 Definitions
 1. Introduction
