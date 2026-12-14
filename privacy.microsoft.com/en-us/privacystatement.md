@@ -1,7 +1,7 @@
 Skip to main content
 Microsoft Privacy Statement
 
-Last Updated: September 2026
+Last Updated: November 2026
 
 What's New?
 
@@ -17,7 +17,7 @@ Microsoft complies with the EU-U.S., UK Extension to the EU-U.S., and Swiss-U.S.
 
 Contact us
 
-If you have a privacy concern, complaint, or question for the Microsoft privacy team or Data Protection Officer, please visit our privacy support and requests page and click on “Contact the Microsoft privacy team or the Microsoft Data Protection Officer” menu. For more information about contacting Microsoft, including Microsoft Ireland Operations Limited, see the How to contact us section of this privacy statement.
+If you have a privacy concern, complaint, or question for the Microsoft privacy team or Data Protection Officer, please visit our Privacy support and requests page and click on “Contact the Microsoft privacy team or the Microsoft Data Protection Officer” menu. For more information about contacting Microsoft, including Microsoft Ireland Operations Limited, see the How to contact us section of this privacy statement.
 
 Your privacy is important to Microsoft. This privacy statement explains the personal data we process, how we process it, and for what purposes.
 
