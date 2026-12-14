@@ -191,13 +191,15 @@ I understand my personal data will be processed in accordance with Google’s Pr
 
 I would like to receive newsletters from Google Cloud and Workspace.
 
-Sign me up to receive news, product updates, event information and special offers about Google Cloud from Google.
-
 I understand my personal data will be processed in accordance with Google’s Privacy Policy.
 
 I would like to receive newsletters from Google Cloud and Workspace.
 
 Sign me up to receive news, product updates, event information and special offers about Google Cloud from Google.
+
+I understand my personal data will be processed in accordance with Google’s Privacy Policy.
+
+I would like to receive newsletters from Google Cloud and Workspace.
 
 I understand my personal data will be processed in accordance with Google’s Privacy Policy.
 
@@ -208,6 +210,9 @@ Sign me up to receive news, product updates, event information and special offer
 I understand my personal data will be processed in accordance with Google’s Privacy Policy.
 
 Chci dostávat zpravodaje ze služeb Google Cloud a Workspace
+
+I understand my personal data will be processed in accordance with Google’s Privacy Policy.
+
 Jeg vil gerne modtage nyhedsbreve fra Google Cloud og Workspace
 
 Jeg er indforstået med, at mine personoplysninger behandles i overensstemmelse med Googles privatlivspolitikker.
@@ -217,6 +222,9 @@ Ich möchte Newsletter von Google Cloud und Google Workspace erhalten.
 Ich bin damit einverstanden, dass meine personenbezogenen Daten gemäß der Datenschutzerklärung von Google verarbeitet werden.
 
 I would like to receive newsletters from Google Cloud and Workspace.
+
+I understand my personal data will be processed in accordance with Google’s Privacy Policy.
+
 I would like to receive newsletters from Google Cloud and Workspace.
 
 Sign me up to receive news, product updates, event information and special offers about Google Cloud from Google.
@@ -237,8 +245,6 @@ Acepto que mis datos personales se traten de acuerdo con la Política de Privaci
 
 I would like to receive newsletters from Google Cloud and Workspace.
 
-Sign me up to receive news, product updates, event information and special offers about Google Cloud from Google.
-
 I understand my personal data will be processed in accordance with Google’s Privacy Policy.
 
 I would like to receive newsletters from Google Cloud and Workspace.
@@ -248,11 +254,17 @@ Sign me up to receive news, product updates, event information and special offer
 I understand my personal data will be processed in accordance with Google’s Privacy Policy.
 
 I would like to receive newsletters from Google Cloud and Workspace.
+
+I understand my personal data will be processed in accordance with Google’s Privacy Policy.
+
 Haluan saada Google Cloudin ja Workspacen uutiskirjeitä
 
 Ymmärrän, että henkilökohtaista dataani käsitellään Googlen tietosuojakäytännön mukaisesti.
 
 I would like to receive newsletters from Google Cloud and Workspace.
+
+I understand my personal data will be processed in accordance with Google’s Privacy Policy.
+
 Je souhaite recevoir les newsletters de Google Cloud et Workspace
 
 Je comprends que mes données à caractère personnel seront traitées conformément aux Règles de confidentialité de Google.
@@ -270,13 +282,17 @@ Sign me up to receive news, product updates, event information and special offer
 I understand my personal data will be processed in accordance with Google’s Privacy Policy.
 
 I would like to receive newsletters from Google Cloud and Workspace.
-I would like to receive newsletters from Google Cloud and Workspace.
 
-Sign me up to receive news, product updates, event information and special offers about Google Cloud from Google.
+I understand my personal data will be processed in accordance with Google’s Privacy Policy.
+
+I would like to receive newsletters from Google Cloud and Workspace.
 
 I understand my personal data will be processed in accordance with Google’s Privacy Policy.
 
 Szeretnék hírleveleket kapni a Google Cloudtól és a Workspace-től
+
+I understand my personal data will be processed in accordance with Google’s Privacy Policy.
+
 Saya ingin menerima newsletter dari Google Cloud dan Workspace
 
 Saya memahami bahwa data pribadi saya akan diproses sesuai Kebijakan Privasi Google.
@@ -337,13 +353,13 @@ Retention and use period: until the end of the inquiry process and marketing com
 
 I would like to receive newsletters from Google Cloud and Workspace.
 
-Sign me up to receive news, product updates, event information and special offers about Google Cloud from Google.
-
 I understand my personal data will be processed in accordance with Google’s Privacy Policy.
 
 I would like to receive newsletters from Google Cloud and Workspace.
 
-Sign me up to receive news, product updates, event information and special offers about Google Cloud from Google.
+I understand my personal data will be processed in accordance with Google’s Privacy Policy.
+
+I would like to receive newsletters from Google Cloud and Workspace.
 
 I understand my personal data will be processed in accordance with Google’s Privacy Policy.
 
@@ -392,23 +408,29 @@ Quero receber newsletters do Google Cloud e Workspace
 Compreendo que os meus dados pessoais serão processados de acordo com a Política de Privacidade da Google.
 
 I would like to receive newsletters from Google Cloud and Workspace.
+
+I understand my personal data will be processed in accordance with Google’s Privacy Policy.
+
 Я хочу получать рассылку о Google Cloud и Workspace
 
 Я понимаю, что мои персональные данные будут обрабатываться в соответствии с Политикой конфиденциальности Google.
 
 I would like to receive newsletters from Google Cloud and Workspace.
 
-Sign me up to receive news, product updates, event information and special offers about Google Cloud from Google.
+I understand my personal data will be processed in accordance with Google’s Privacy Policy.
+
+I would like to receive newsletters from Google Cloud and Workspace.
 
 I understand my personal data will be processed in accordance with Google’s Privacy Policy.
 
 I would like to receive newsletters from Google Cloud and Workspace.
 
-Sign me up to receive news, product updates, event information and special offers about Google Cloud from Google.
-
 I understand my personal data will be processed in accordance with Google’s Privacy Policy.
 
 I would like to receive newsletters from Google Cloud and Workspace.
+
+I understand my personal data will be processed in accordance with Google’s Privacy Policy.
+
 Jag vill få nyhetsbrev från Google Cloud och Workspace
 
 Jag är medveten om att mina personuppgifter behandlas enligt Googles integritetspolicy.
@@ -436,6 +458,9 @@ I understand my personal data will be processed in accordance with Google’s Pr
 ฉันเข้าใจว่าข้อมูลส่วนตัวของฉันจะได้รับการประมวลผลตามนโยบายความเป็นส่วนตัวของ Google
 
 I would like to receive newsletters from Google Cloud and Workspace.
+
+I understand my personal data will be processed in accordance with Google’s Privacy Policy.
+
 Google Cloud ve Workspace bültenlerini almak istiyorum
 
 Kişisel verilerimin Google'ın Gizlilik Politikası'na uygun olarak işleneceğini anlıyorum.
