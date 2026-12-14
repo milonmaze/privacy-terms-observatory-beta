@@ -12,7 +12,7 @@ Looking to change your privacy settings?
 
 Take the Privacy Checkup
 
-Effective November 30, 2026 Archived versions Download PDF
+Effective December 10, 2026 Archived versions Download PDF
 Contents
 Introduction
 Information Google collects
@@ -93,7 +93,7 @@ Information about things near your device, such as Wi-Fi access points, cell tow
 
 The types of location data we collect and how long we store it depend in part on your device and account settings. For example, you can turn your Android device’s location on or off using the device’s settings app. You can also turn on Timeline if you want to create a private map of where you go with your signed-in devices. Depending on your settings, your searches and other activity from Google services, which may also include location information, are saved as history to your Google Account. For example, activity from services like Search, Maps, and Shopping is saved to Search Services History, and your activity on some other Google sites and apps is saved to Web & App Activity. Learn more about how we use location information.
 
-In some circumstances, Google also collects information about you from publicly accessible sources. For example, if your name appears in your local newspaper, Google’s Search engine may index that article and display it to other people if they search for your name. We may also collect information about you from trusted partners, such as directory services who provide us with business information to be displayed on Google’s services, marketing partners who provide us with information about potential customers of our business services, and security partners who provide us with information to protect against abuse. We also receive information from partners to provide advertising and research services on their behalf.
+In some circumstances, Google also collects information about you from publicly accessible sources. For example, if your name appears in your local newspaper, Google’s Search engine may index that article and display it to other people if they search for your name. We may also collect information about you from trusted partners, such as directory services who provide us with business information to be displayed on Google’s services, marketing partners who provide us with information about potential customers of our business services, and security partners who provide us with information to protect against abuse. We also receive information from partners to provide advertising and research services on their behalf. We may also receive certain information, such as your general age range, about you from third parties to help us provide age-appropriate experiences.
 
 We use various technologies to collect and store information, including cookies, pixel tags, local storage, such as browser web storage or application data caches, databases, and server logs.
 
@@ -108,7 +108,7 @@ We use your information to deliver our services, like processing the terms you s
 
 Maintain & improve our services
 
-We also use your information to ensure our services are working as intended, such as tracking outages or troubleshooting issues that you report to us. And we use your information to make improvements to our services — for example, understanding which search terms are most frequently misspelled helps us improve spell-check features used across our services.
+We also use your information to ensure our services are working as intended, such as tracking outages or troubleshooting issues that you report to us. And we use your information to make improvements to our services — for example, understanding which search terms are most frequently misspelled helps us improve spell-check features used across our services. Where possible, we anonymize your information before using it for these purposes.
 
 Develop new services
 
@@ -250,7 +250,7 @@ We do not share your personal information with companies, organizations, or indi
 
 With your consent
 
-We’ll share personal information outside of Google when we have your consent. For example, if you use Google Home to make a reservation through a booking service, we’ll get your permission before sharing your name or phone number with the restaurant. We also provide you with controls to review and manage third party apps and sites you have given access to data in your Google Account. We’ll ask for your explicit consent to share any sensitive personal information.
+We’ll share personal information outside of Google when we have your consent. For example, if you use Google Home to make a reservation through a booking service, we’ll get your permission before sharing your name or phone number with the restaurant. Or if you direct us to, we’ll share information with partners on certain YouTube content to support content providers and improve the relevance of advertising. We provide you with controls to review and manage third party apps and sites you have given access to data in your Google Account. We’ll ask for your explicit consent to share any sensitive personal information.
 
 With domain administrators
 
@@ -273,7 +273,7 @@ We will share personal information outside of Google if we have a good-faith bel
 Respond to any applicable law, regulation,legal process, or enforceable governmental request. We share information about the number and type of requests we receive from governments in our Transparency Report.
 Enforce applicable Terms of Service, including investigation of potential violations.
 Detect, prevent, or otherwise address fraud, security, or technical issues.
-Protect against harm to the rights, property or safety of Google, our users, or the public.
+Protect against harm to the rights, property or safety of Google, our users (including taking measures to ensure age-appropriate experiences), or the public.
 
 We may share non-personally identifiable information publicly and with our partners — like publishers, advertisers, developers, or rights holders. For example, we share information publicly to show trends about the general use of our services. We also allow specific partners to collect information from your browser or device for advertising and measurement purposes using their own cookies or similar technologies.
 
@@ -363,7 +363,7 @@ Commercial information such as your payment information and a history of purchas
 
 Biometric information if you choose to provide it, such as fingerprints in Google’s product development studies.
 
-Internet, network, and other activity information such as your search terms; views and interactions with content and ads; Chrome browsing history you’ve synced with your Google Account; information about the interaction of your apps, browsers, and devices with our services (like IP address, crash reports, and system activity); and activity on third-party sites and apps that use our services. You can review and control activity data stored in your Google Account in My Activity.
+Internet, network, and other activity information such as your search terms; views and interactions with content and ads; Chrome browsing history you’ve synced with your Google Account; information about the interaction of your apps, browsers, and devices with our services (like IP address, crash reports, and system activity or other unique identifiers); and activity on third-party sites and apps that use our services. You can review and control activity data stored in your Google Account in My Activity.
 
 Geolocation data, such as may be determined by GPS, IP address, and other data from sensors on or around your device, depending in part on your device and account settings. Depending on these settings, this may include precise location data, for example GPS data for Android features like navigation or finding your phone. Learn more about Google’s use of location information.
 
@@ -399,7 +399,7 @@ Parties with whom information may be disclosed
 
 Other people with whom you choose to share your information, like docs or photos, videos or comments on YouTube, or health information through Fitbit’s social features and third party applications.
 
-Third parties with your consent, such as services that integrate with Google’s services. You can review and manage third party apps and sites with access to data in your Google Account. See more details about when Google shares your information.
+Third parties with your consent, such as services that integrate with Google’s services, or for advertising on certain YouTube content where you direct us. You can review and manage third party apps and sites with access to data in your Google Account. See more details about when Google shares your information.
 
 Service providers, trusted businesses, or persons that process information on Google’s behalf, based on our instructions and in compliance with our Privacy Policy and any other appropriate confidentiality and security measures.
 
@@ -425,6 +425,7 @@ Specific Google services
 
 The following privacy notices provide additional information about some Google services:
 
+Consumer Health Privacy Notice
 Payments
 Fiber
 Gemini Apps
