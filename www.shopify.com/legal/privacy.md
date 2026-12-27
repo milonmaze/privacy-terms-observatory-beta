@@ -109,10 +109,9 @@ If you are located in the EEA, the UK, the Middle East, South America, or Africa
 
 Shopify International Ltd.
 Attn: Data Protection Officer
-c/o Intertrust Ireland
-2nd Floor 1-2 Victoria Buildings
-Haddington Road
-Dublin 4, D04 XN32
+The Sidings, 4th Floor
+Grand Canal Quay
+Dublin D02 E7K8
 Ireland
 
 
