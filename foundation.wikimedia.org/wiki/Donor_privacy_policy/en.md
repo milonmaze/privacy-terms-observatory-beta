@@ -1,4 +1,8 @@
 Jump to content
+
+You are invited to celebrate Wikipedia Day in Los Angeles on Saturday, January 16!
+Sign up here.
+
 (Redirected from Donor privacy policy/en)
 Translate this page
 Other languages:	
